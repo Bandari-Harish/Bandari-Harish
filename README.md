@@ -11,7 +11,6 @@
 ### 🚀 About Me
 
 - 💻 Frontend Developer with **1.5+ years** of experience building responsive, scalable web apps
-- 🏢 Currently an **Associate Developer at SPRUKO Technologies**, working with Angular, TypeScript & SCSS
 - 🌱 Passionate about writing clean, maintainable code and crafting user-friendly interfaces
 - 🛠️ Comfortable across the frontend stack — from component architecture to pixel-perfect responsive design
 - 📫 Reach me at **hb.harishbandari@gmail.com**
@@ -41,26 +40,12 @@
 **[Property Management Dashboard](#)**
 Responsive dashboard for browsing property listings, with a secure admin panel (auth + CRUD) integrated with REST APIs.
 
-**[Weather Dashboard](#)**
+**[Weather Dashboard](https://github.com/Bandari-Harish/HB-WEATHER-DASHBOARD)**
 Real-time weather app using the OpenWeather & IPInfo APIs — auto location detection, hourly & 7-day forecasts, built with HTML, SCSS, Bootstrap 5 & JS.
 
-**[Portfolio Website](#)**
+**[Portfolio Website](https://github.com/Bandari-Harish/HB-PORTFOLIO)**
 Personal portfolio showcasing skills and projects, deployed on GitHub Pages.
 
-> 🔗 Update the links above with your actual repo URLs once pinned.
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Bandari-Harish&show_icons=true&theme=default" alt="Harish's GitHub stats" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Bandari-Harish" alt="Harish's GitHub streak" height="165"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bandari-Harish&layout=compact" alt="Top languages" />
-</p>
 
 ---
 
